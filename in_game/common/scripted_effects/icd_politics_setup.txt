@@ -1,7 +1,6 @@
 ﻿
 icd_politics_setup = {
 	
-
 	every_country = {
 		limit = {
 			religion.group = religion_group:muslim
@@ -53,7 +52,20 @@ icd_politics_setup = {
 	
 	c:MAM = {
 		grant_estate_privilege = estate_privilege:icd_druze_emirs
+		grant_estate_privilege = estate_privilege:icd_protected_military_tradition
+		grant_estate_privilege = estate_privilege:icd_soldiers_in_the_administration
+		grant_estate_privilege = estate_privilege:icd_military_court_life
+		grant_estate_privilege = estate_privilege:icd_autonomous_commanders
+		grant_estate_privilege = estate_privilege:icd_full_professionalization_of_the_army
+		grant_estate_privilege = estate_privilege:icd_veteran_benefits
+		grant_estate_privilege = estate_privilege:icd_increased_salaries
+		grant_estate_privilege = estate_privilege:icd_military_identity
 		revoke_estate_privilege = estate_privilege:dhimmi_promote_tolerance
+		revoke_estate_privilege = estate_privilege:nobles_land_rights
+		revoke_estate_privilege = estate_privilege:noble_marriage_rights
+		revoke_estate_privilege = estate_privilege:banal_lordship
+		revoke_estate_privilege = estate_privilege:primacy_of_nobility
+		revoke_estate_privilege = estate_privilege:feudal_mercenary_contracts
 		add_policy = policy:icd_four_appointed_chiefs
 		add_policy = policy:land_acquisition
 	}

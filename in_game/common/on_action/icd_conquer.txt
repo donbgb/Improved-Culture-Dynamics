@@ -4,7 +4,6 @@ on_location_changed_owner = {
 	on_actions = {
 		icd_stop_religion
 		icd_caliph_change
-		icd_waqf_location_recalculate
 	}
 }
 
@@ -38,36 +37,6 @@ icd_caliph_change = {
 	}
 }
 
-icd_waqf_location_recalculate = {
-	trigger = {
-		scope:winner = { 
-			religion.group = religion_group:muslim 
-			num_locations > 0
-			is_real_country = yes
-			has_variable = 2
-			var:icd_waqf_base_var > 0
-		}
-	}
-	
-	effect = {
-		if = {
-			limit = {
-				root = { dominant_religion.group != religion_group:muslim }
-				scope:loser = { religion.group != religion_group:muslim }
-			}
-			scope:winner = {
-				change_variable = {
-					name = icd_waqf_base_var
-					subtract = {
-						value = var:icd_waqf_base_var
-						divide = 2
-						divide = scope:winner.num_locations
-					}
-				}
-			}
-		}
-	}
-}
 
 on_character_death = {
 

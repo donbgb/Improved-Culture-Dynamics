@@ -22,6 +22,7 @@ icd_culture_on_action = {
 	}
 	
 	effect = {
+		icd_estate_more_setup = yes
 		icd_cultural_setup = yes
 		icd_religion_setup = yes
 		icd_remove_accepted_tolerated_cultures = yes
