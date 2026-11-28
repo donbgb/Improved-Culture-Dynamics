@@ -3,6 +3,7 @@
 	group = muslim
 	language = classical_arabic_dialect
 
+	allow_mysticism_vs_jurisprudence = yes
 	
 	religious_school = wahbi_school
 	religious_school = azzabas_school
