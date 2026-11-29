@@ -11,13 +11,13 @@
  clergy_estate_alawite: "Khassa"
 
  icd_nobles_estate_mamluk: "Mutadarrikūn"
- icd_military_estate_mamluk: "Mamluk 'Umarā'"
+ icd_military_estate_mamluk: "Mamālīk"
  
  icd_peasants_estate_arabic: "Fallāḥīn"
  icd_tribes_estate_arabic: "ʿUrbān"
 
  military_estate: "Military"
- military_estate_desc: ""
+ military_estate_desc: "Usually a country's military is tied to other Estates from where they are drawn from or to the Crown.\n\nIn particular societies and contexts, however, creation of unique forms of admission into the military or a unique socioeconomic role played by it can transform the military into its own independent institution, paid for by the [ShowEstateTypeName('crown_estate')] but autonomous of it and often acting in their own self-interest by using their power to coerce and threaten for privileges."
  household_estate: "Household"
  household_estate_desc: ""
  
