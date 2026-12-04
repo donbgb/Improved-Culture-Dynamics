@@ -637,7 +637,7 @@ icd_cultural_setup = {
 		}
 	}
 	province_definition:alexandria_province = {
-		every_location_in_area = {
+		every_location_in_province_definition = {
 			limit = {
 				NOT = {
 					this = location:alexandria
