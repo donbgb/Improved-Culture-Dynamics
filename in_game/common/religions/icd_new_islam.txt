@@ -50,9 +50,9 @@ nizari_religion = {
 	
 	religious_school = nizari_school
 	
-	allow_mysticism_vs_jurisprudence = yes
 
 	definition_modifier = {
+		allow_mysticism_vs_jurisprudence = yes
 		discipline = 0.025
 
 		ban_imports_of_wine = yes
@@ -81,9 +81,9 @@ mustali_religion = {
 	
 	religious_school = mustali_school
 	
-	allow_mysticism_vs_jurisprudence = yes
 
 	definition_modifier = {
+		allow_mysticism_vs_jurisprudence = yes
 		trade_range_modifier = 0.15
 		diplomatic_range_modifier = 0.1
 		naval_range_modifier = 0.1

@@ -12,9 +12,8 @@ icd_heathen_oppression = {
 }
 
 is_protected_pop = {
-	OR = {
-		AND = {
-			religion.group = religion_group:israelite_group
+	trigger_if = {
+		limit = {
 			owner ?= {
 				OR = {
 					has_policy = icd_aljama_communities
@@ -24,167 +23,180 @@ is_protected_pop = {
 					has_policy = icd_subjugated_communities
 				}
 			}
-			location.dominant_religion.group = owner.religion.group
 		}
-		AND = {
-			religion.group = religion_group:muslim
+		religion.group = religion_group:israelite_group
+		location.dominant_religion.group = owner.religion.group
+	}
+	trigger_else_if = {
+		limit = {
 			owner ?= {
 				OR = {
 					has_policy = icd_aljama_communities
 					has_policy = icd_subjugated_communities
 				}
 			}
-			location.dominant_religion.group = owner.religion.group
 		}
-		AND = {
-			is_dhimmi = yes
+		religion.group = religion_group:muslim
+		location.dominant_religion.group = owner.religion.group
+	}
+	
+	trigger_else_if = {
+		limit = {
 			owner ?= {
 				religion.group = religion_group:muslim
 			}
 		}
-		AND = {
+		is_dhimmi = yes
+	}
+	
+	trigger_else_if = {
+		limit = {
 			owner ?= {
 				modifier:tolerance_heretic >= -1.5
 			}
-			religion != owner.religion
-			religion.group = owner.religion.group
-			owner.religion = { religious_view = { target = prev.religion value = kindred } }	
 		}
-		AND = {
-			owner ?= {
-				modifier:tolerance_heretic >= -0.5
+		OR = {
+			AND = {
+				owner ?= {
+					modifier:tolerance_heretic >= -1.5
+				}
+				religion.group = owner.religion.group
+				owner.religion = { religious_view = { target = prev.religion value = kindred } }	
 			}
-			religion != owner.religion
-			religion.group = owner.religion.group
-			owner.religion = { religious_view = { target = prev.religion value = positive } }	
-		}
-		AND = {
-			owner ?= {
-				modifier:tolerance_heretic >= 0
+			AND = {
+				owner ?= {
+					modifier:tolerance_heretic >= -0.5
+				}
+				religion.group = owner.religion.group
+				owner.religion = { religious_view = { target = prev.religion value = positive } }	
 			}
-			religion != owner.religion
-			religion.group = owner.religion.group
-			owner.religion = { religious_view = { target = prev.religion value = neutral } }	
-		}
-		AND = {
-			owner ?= {
-				modifier:tolerance_heretic >= 0.5
+			AND = {
+				owner ?= {
+					modifier:tolerance_heretic >= 0
+				}
+				religion.group = owner.religion.group
+				owner.religion = { religious_view = { target = prev.religion value = neutral } }	
 			}
-			religion != owner.religion
-			religion.group = owner.religion.group
-			owner.religion = { religious_view = { target = prev.religion value >= negative } }	
-		}
-		AND = {
-			owner ?= {
-				modifier:tolerance_heretic >= 1.5
+			AND = {
+				owner ?= {
+					modifier:tolerance_heretic >= 0.5
+				}
+				religion.group = owner.religion.group
+				owner.religion = { religious_view = { target = prev.religion value >= negative } }	
 			}
-			religion != owner.religion
-			religion.group = owner.religion.group
-			owner.religion = { religious_view = { target = prev.religion value = enemy } }	
+			AND = {
+				owner ?= {
+					modifier:tolerance_heretic >= 1.5
+				}
+				religion.group = owner.religion.group
+			}
 		}
-		
-		AND = {
+	}
+	
+	trigger_else_if = {
+		limit = {
 			owner ?= {
 				modifier:tolerance_heathen >= -1.5
 			}
-			religion.group != owner.religion.group
-			owner.religion = { religious_view = { target = prev.religion value = kindred } }	
 		}
-		AND = {
-			owner ?= {
-				modifier:tolerance_heathen >= -0.5
+		OR = {
+			AND = {
+				owner ?= {
+					modifier:tolerance_heathen >= -1.5
+				}
+				religion.group != owner.religion.group
+				owner.religion = { religious_view = { target = prev.religion value = kindred } }	
 			}
-			religion.group != owner.religion.group
-			owner.religion = { religious_view = { target = prev.religion value = positive } }	
+			AND = {
+				owner ?= {
+					modifier:tolerance_heathen >= -0.5
+				}
+				religion.group != owner.religion.group
+				owner.religion = { religious_view = { target = prev.religion value = positive } }	
+			}
+			AND = {
+				owner ?= {
+					modifier:tolerance_heathen >= 0
+				}
+				religion.group != owner.religion.group
+				owner.religion = { religious_view = { target = prev.religion value = neutral } }	
+			}
+			AND = {
+				owner ?= {
+					modifier:tolerance_heathen >= 0.5
+				}
+				religion.group != owner.religion.group
+				owner.religion = { religious_view = { target = prev.religion value >= negative } }	
+			}
+			AND = {
+				owner ?= {
+					modifier:tolerance_heathen >= 1.5
+				}
+				religion.group != owner.religion.group
+			}
 		}
-		AND = {
-			owner ?= {
-				modifier:tolerance_heathen >= 0
+	}
+
+	trigger_else = {
+		OR = {
+			AND = {
+				owner ?= {
+					modifier:global_burghers_conversion_blocked = yes
+				}
+				pop_type = pop_type:burghers
 			}
-			religion.group != owner.religion.group
-			owner.religion = { religious_view = { target = prev.religion value = neutral } }	
-		}
-		AND = {
-			owner ?= {
-				modifier:tolerance_heathen >= 0.5
+			AND = {
+				owner ?= {
+					modifier:global_clergy_conversion_blocked = yes
+				}
+				pop_type = pop_type:clergy
 			}
-			religion.group != owner.religion.group
-			owner.religion = { religious_view = { target = prev.religion value >= negative } }	
-		}
-		AND = {
-			owner ?= {
-				modifier:tolerance_heathen >= 1.5
+			AND = {
+				owner ?= {
+					modifier:global_laborers_conversion_blocked = yes
+				}
+				pop_type = pop_type:laborers
 			}
-			religion.group != owner.religion.group
-			owner.religion = { religious_view = { target = prev.religion value = enemy } }	
-		}
-		
-		AND = {
-			owner ?= {
-				modifier:global_burghers_conversion_blocked = yes
+			AND = {
+				owner ?= {
+					modifier:global_nobles_conversion_blocked = yes
+				}
+				pop_type = pop_type:nobles
 			}
-			pop_type = pop_type:burghers
-		}
-		AND = {
-			owner ?= {
-				modifier:global_clergy_conversion_blocked = yes
+			AND = {
+				owner ?= {
+					modifier:global_peasants_conversion_blocked = yes
+				}
+				pop_type = pop_type:peasants
 			}
-			pop_type = pop_type:clergy
-		}
-		AND = {
-			owner ?= {
-				modifier:global_laborers_conversion_blocked = yes
+			AND = {
+				owner ?= {
+					modifier:global_soldiers_conversion_blocked = yes
+				}
+				pop_type = pop_type:soldiers
 			}
-			pop_type = pop_type:laborers
-		}
-		AND = {
-			owner ?= {
-				modifier:global_nobles_conversion_blocked = yes
+			AND = {
+				owner ?= {
+					modifier:global_tribesmen_conversion_blocked = yes
+				}
+				pop_type = pop_type:tribesmen
 			}
-			pop_type = pop_type:nobles
-		}
-		AND = {
-			owner ?= {
-				modifier:global_peasants_conversion_blocked = yes
-			}
-			pop_type = pop_type:peasants
-		}
-		AND = {
-			owner ?= {
-				modifier:global_soldiers_conversion_blocked = yes
-			}
-			pop_type = pop_type:soldiers
-		}
-		AND = {
-			owner ?= {
-				modifier:global_tribesmen_conversion_blocked = yes
-			}
-			pop_type = pop_type:tribesmen
 		}
 	}
 }
 
 icd_is_pagan = {
-	OR = {
-		religion.group = religion_group:folk_african_group
-		religion.group = religion_group:folk_argentinian_group
-		religion.group = religion_group:folk_aridoamerica_group
-		religion.group = religion_group:folk_asian_group
-		religion.group = religion_group:folk_australian_group
-		religion.group = religion_group:folk_brazilian_group
-		religion.group = religion_group:folk_caribbean_group
-		religion.group = religion_group:folk_central_american_group
-		religion.group = religion_group:tonal_group
-		religion.group = religion_group:folk_european_group
-		religion.group = religion_group:folk_melanesian_group
-		religion.group = religion_group:folk_micronesian_group
-		religion.group = religion_group:folk_north_american_group
-		religion.group = religion_group:folk_papuan_group
-		religion.group = religion_group:folk_permic_group
-		religion.group = religion_group:folk_peruvian_group
-		religion.group = religion_group:folk_polynesian_group
-		religion.group = religion_group:folk_se_asian_group
-		religion.group = religion_group:folk_south_american_group
+	NOT = {
+		religion.group = religion_group:christian
+		religion.group = religion_group:muslim
+		religion.group = religion_group:buddhist
+		religion.group = religion_group:dharmic
+		religion.group = religion_group:zoroastrian_group
+		religion.group = religion_group:israelite_group
+		religion.group = religion_group:mandean_group
+		religion.group = religion_group:yazidi_group
+		religion.group = religion_group:manichaean_group
+		religion.group = religion_group:druze_group
 	}
 }
 
