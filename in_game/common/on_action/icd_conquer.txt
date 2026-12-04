@@ -37,7 +37,6 @@ icd_caliph_change = {
 	}
 }
 
-
 on_character_death = {
 
 	on_actions = {

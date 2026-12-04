@@ -1058,7 +1058,7 @@
 							religion = religion:catholic
 						}
 						any_owned_location = {
-							dominant_religion = { group = religion_group:christian }
+							dominant_religion ?= { group = religion_group:christian }
 							dominant_religion != prev.religion
 						}
 						any_neighbor_country = {
