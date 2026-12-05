@@ -82,11 +82,8 @@ icd_full_professionalization_of_the_army = {
 		monthly_nobles_estate_rebel_growth = -0.25
 		
 		nobles_estate_target_satisfaction = medium_privilege_target_satisfaction_penalty
-		burghers_estate_target_satisfaction = small_privilege_target_satisfaction_penalty
-		peasants_estate_target_satisfaction = small_privilege_target_satisfaction_penalty
 		cossacks_estate_target_satisfaction = small_privilege_target_satisfaction_penalty
 		tribes_estate_target_satisfaction = small_privilege_target_satisfaction_penalty
-		dhimmi_estate_target_satisfaction = small_privilege_target_satisfaction_penalty
 		
 		nobles_estate_blocked_from_leading_military = yes
 		peasants_estate_blocked_from_leading_military = yes
@@ -211,7 +208,7 @@ icd_permitted_privatization_of_iqtas = {
 		global_military_estate_power = 0.25
 		
 		global_max_control = -0.05
-		estate_enrichment = 0.05
+		estate_enrichment = -0.05
 	}
 }
 
