@@ -9,12 +9,24 @@
 		always = yes
 	}
 	
-	icd_autonomous_communities = {
+	icd_tributary_relations = {
+		country_modifier = {
+			can_assign_governors = no
+			global_integration_speed_modifier = -0.2
+			may_not_take_land_in_peace_treaties = yes
+			subjugation_preference_modifier = 0.25
+		}
+		estate_preferences = {
+		}
+		years = 2
+	}
+	
+	icd_autonomous_collection = {
 		country_modifier = {
 			can_assign_governors = no
 			global_integration_speed_modifier = -0.2
 			
-			global_pop_conversion_speed_modifier = -0.8
+			global_pop_conversion_speed_modifier = -0.5
 			global_pop_assimilation_speed_modifier = -0.25
 			global_tribal_promotion = -0.2
 			monthly_towards_decentralization = societal_value_monthly_move
@@ -24,11 +36,11 @@
 		years = 2
 	}
 	
-	icd_communes = {
+	icd_communal_contribution = {
 		country_modifier = {	
 			global_peasants_estate_power = 3
 			embrace_institution_cost_modifier = 0.05
-			global_nobles_rural_desired_pop = -0.02
+			global_nobles_rural_desired_pop = -0.03
 			casus_belli_creation_speed_modifier = -0.1
 			
 			global_peasant_enfranchisment = 0.4
@@ -46,6 +58,23 @@
 		}
 		years = 2
 	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 	icd_gentry_system = {
 		country_modifier = {

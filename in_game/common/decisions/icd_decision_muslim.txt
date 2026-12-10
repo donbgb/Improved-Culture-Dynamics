@@ -73,8 +73,9 @@ icd_establish_shia_sufi_order = {
 	}
 	
 	allow = {
-		any_owned_location = {
-			is_holding_of_any_religious_order = yes
+		OR = {
+			country_rank = country_rank:rank_empire
+			country_rank = country_rank:rank_kingdom
 		}
 		current_year > 1400
 	}

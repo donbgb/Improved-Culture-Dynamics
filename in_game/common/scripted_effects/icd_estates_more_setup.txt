@@ -167,12 +167,56 @@ icd_estate_more_setup = {
 		}
 		add_gold_to_estate = {
             estate_type = estate_type:military_estate
-            value = 200
+            value = 300
         }
 		add_gold_to_estate = {
             estate_type = estate_type:nobles_estate
             value = -100
         }
+		"estate(estate_type:nobles_estate)" = {
+			every_building_owned_by_estate = {
+				location = {
+					destroy_building = prev
+				}
+			}
+		}
+		create_character = {
+			first_name = name_qawsun
+			female = no
+			birth_location = location:sarai_al_jadid
+			culture = culture:mongolian_culture
+			religion = religion:sunni
+			birth_date = 1302.1.1
+			estate = estate_type:military_estate
+			adm = { 70 80 }
+			dip = { 60 80 }
+			mil = { 60 80 }
+		}
+		create_character = {
+			first_name = name_tankiz
+			female = no
+			culture = culture:crimean
+			religion = religion:sunni
+			birth_date = 1280.1.1
+			estate = estate_type:military_estate
+			adm = { 70 85 }
+			dip = { 70 85 }
+			mil = { 50 70 }
+		}
+		create_character = {
+			female = no
+			culture = culture:azeri_culture
+			religion = religion:sunni
+			age = { 30 40 }
+			estate = estate_type:military_estate
+		}
+		create_character = {
+			female = no
+			culture = culture:turkoman_culture
+			religion = religion:sunni
+			age = { 25 37 }
+			estate = estate_type:military_estate
+		}
 	}
 	c:CHI = {
 		every_pop = {

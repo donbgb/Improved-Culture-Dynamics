@@ -43,3 +43,15 @@ icd_military_happiness = {
 
 	military_estate_target_satisfaction = 1.0
 }
+icd_military_can_army = {
+	type = country
+	
+	potential_trigger = {
+		country_has_estate = estate_type:military_estate
+	}
+	hide_effects = yes
+	alert = no
+	requires_real = yes
+	
+	military_estate_allowed_leading_military = yes
+}

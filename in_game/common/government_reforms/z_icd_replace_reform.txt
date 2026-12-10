@@ -15,6 +15,7 @@ REPLACE:mamluk_government = {
 		monthly_army_tradition = 0.1
 		court_spending_efficiency = -0.1
 		base_military_estate_power_modifier = 1.0
+		global_nobles_estate_power = -0.5
 	}
 	years = 2
 }
