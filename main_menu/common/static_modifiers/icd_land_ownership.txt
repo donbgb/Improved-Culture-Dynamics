@@ -1,0 +1,64 @@
+﻿
+icd_autonomous_community = {
+	game_data = {
+		category = province
+	}
+	
+	
+}
+
+icd_commune = {
+	game_data = {
+		category = province
+	}
+}
+icd_autonomous_estate = {
+	game_data = {
+		category = province
+	}
+}
+icd_landed_estate = {
+	game_data = {
+		category = province
+	}
+}
+icd_colonial_estate = {
+	game_data = {
+		category = province
+	}
+}
+icd_gentry_estate = {
+	game_data = {
+		category = province
+	}
+}
+icd_private_estate = {
+	game_data = {
+		category = province
+	}
+}
+icd_contracted_notable = {
+	game_data = {
+		category = province
+	}
+}
+icd_contracted_courtier = {
+	game_data = {
+		category = province
+	}
+}
+icd_contracted_military = {
+	game_data = {
+		category = province
+	}
+}
+icd_contracted_tribe = {
+	game_data = {
+		category = province
+	}
+}
+icd_pastoral_use_right = {
+	game_data = {
+		category = province
+	}
+}

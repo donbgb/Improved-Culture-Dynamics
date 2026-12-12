@@ -1,0 +1,7 @@
+﻿
+icd_land_ownership_setup = {
+	every_area = {
+		every_province_in_area = {
+		}
+	}
+}

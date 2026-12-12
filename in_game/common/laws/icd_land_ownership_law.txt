@@ -21,7 +21,7 @@
 		years = 2
 	}
 	
-	icd_autonomous_collection = {
+	icd_decentralised_authority = {
 		country_modifier = {
 			can_assign_governors = no
 			global_integration_speed_modifier = -0.2
@@ -36,7 +36,7 @@
 		years = 2
 	}
 	
-	icd_communal_contribution = {
+	icd_communal_assemblies = {
 		country_modifier = {	
 			global_peasants_estate_power = 3
 			embrace_institution_cost_modifier = 0.05
@@ -58,187 +58,84 @@
 		}
 		years = 2
 	}
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	icd_gentry_system = {
-		country_modifier = {
-			has_a_parliamentary_system = no
-			global_bureaucracy_implementation_efficiency = 0.2
-			pure_tooltip_entry = icd_gentry_system_tt
-		
-			global_peasant_enfranchisment = 0.1
-			global_peasants_estate_power = 1.5
-			
-			monthly_towards_centralization = societal_value_monthly_move
+	icd_local_courts = {
+		country_modifier = {	
 		}
 		estate_preferences = {
 		}
 		location_modifier = {
-			trigger = {
-				has_proximity_source_building = yes
-			}
 		}
 		years = 2
 	}
-	
-	icd_entailed_estates = {
-		country_modifier = {
-			global_nobles_estate_power = 0.2
-			global_nobles_rural_desired_pop = 0.005
-			stability_cost_efficiency = 0.1
-			
-			global_burghers_estate_power = -0.2
-			global_peasant_enfranchisment = -0.1
-			
-			monthly_towards_aristocracy = societal_value_monthly_move
-			monthly_towards_traditional_economy = societal_value_minor_monthly_move
-		}
-		location_modifier = {
-			trigger = {
-				has_proximity_source_building = yes
-			}
-			local_nobles_estate_power = 2.5
-			local_clergy_estate_power = 0.25
+	icd_commissioned_officials = {
+		country_modifier = {	
 		}
 		estate_preferences = {
+		}
+		location_modifier = {
 		}
 		years = 2
 	}
-	icd_private_estates = {
-		country_modifier = {			
-			global_burghers_estate_power = 0.1
-			global_monthly_prosperity = 0.001
-			monthly_towards_capital_economy = societal_value_minor_monthly_move
-		}
-		location_modifier = {
-			trigger = {
-				has_proximity_source_building = yes
-			}
-			local_nobles_estate_power = 1.5
-			local_burghers_estate_power = 0.5
-			local_clergy_estate_power = 0.5
+	icd_appointed_domains = {
+		country_modifier = {	
 		}
 		estate_preferences = {
+		}
+		location_modifier = {
+		}
+		years = 2
+	}
+	icd_tax_contracting = {
+		country_modifier = {	
+		}
+		estate_preferences = {
+		}
+		location_modifier = {
+		}
+		years = 2
+	}
+	icd_rotational_contracting = {
+		country_modifier = {	
+		}
+		estate_preferences = {
+		}
+		location_modifier = {
 		}
 		years = 2
 	}
 	icd_service_contracting = {
-		country_modifier = {
-			has_a_parliamentary_system = no
-			pure_tooltip_entry = icd_tax_farming_tt
-			global_peasant_enfranchisment = 1.0
-
-			tax_income_efficiency = -0.1
-			global_levy_size_modifier = 0.1
-			army_maintenance_efficiency = 0.25
-			
-			monthly_towards_land = societal_value_minor_monthly_move
-		}
-		location_modifier = {
-			trigger = {
-				has_proximity_source_building = yes
-			}
-			local_nobles_estate_power = 1.0
-			local_military_estate_power = 1.0
+		country_modifier = {	
 		}
 		estate_preferences = {
+		}
+		location_modifier = {
 		}
 		years = 2
 	}
-	icd_local_contracting = {
-		country_modifier = {
-			has_a_parliamentary_system = no
-			pure_tooltip_entry = icd_tax_farming_tt
-			
-			global_nobles_estate_power = 0.75
-			nobles_estate_satisfaction_recovery = -0.001
-			tax_income_efficiency = 0.01
-			
-			monthly_towards_aristocracy = societal_value_monthly_move
-		}
-		location_modifier = {
-			trigger = {
-				has_proximity_source_building = yes
-			}
-			local_nobles_estate_power = 1.5
-			local_burghers_estate_power = 0.5
+	icd_salaried_appointments = {
+		country_modifier = {	
 		}
 		estate_preferences = {
+		}
+		location_modifier = {
 		}
 		years = 2
 	}
-	icd_absentee_contracting = {
-		##country_modifier dependent on bureaucracy law##
-		country_modifier = {
-			has_a_parliamentary_system = no
-			pure_tooltip_entry = icd_tax_farming_tt
-			global_peasant_enfranchisment = 1.0
-			
-			estate_building_destruction_satisfaction_impact = 0.5
-			tax_income_efficiency = 0.05
-			global_crown_estate_power = 0.1
-			global_monthly_development = -0.002
+	icd_municipality_hierarchy = {
+		country_modifier = {	
 		}
 		estate_preferences = {
+		}
+		location_modifier = {
 		}
 		years = 2
 	}
-	icd_amir_contracting = {
-		country_modifier = {
-			has_a_parliamentary_system = no
-			pure_tooltip_entry = icd_tax_farming_tt
-			global_peasant_enfranchisment = 1.0
-			
-			estate_building_destruction_satisfaction_impact = 0.5
-			tax_income_efficiency = 0.02
-			global_tribes_estate_power = 1.0
-			global_nobles_estate_power = -1
-			global_tribal_promotion = -0.5
-			tribes_estate_levy_size = 0.1
-			global_monthly_rural_control = 0.0025
-			global_monthly_urban_control = -0.0025
-			global_monthly_development = -0.001
-			
-			monthly_towards_traditional_economy = societal_value_monthly_move
-		}
-		location_modifier = {
-			trigger = {
-				has_proximity_source_building = yes
-			}
-			local_tribes_estate_power = 2.0
+	icd_kin_domains = {
+		country_modifier = {	
 		}
 		estate_preferences = {
 		}
-		years = 2
-	}
-	icd_ulus_distribution = {
-		country_modifier = {
-			
-		
-			monthly_towards_traditional_economy = societal_value_monthly_move
-		}
 		location_modifier = {
-			trigger = {
-				has_proximity_source_building = yes
-			}
-		}
-		estate_preferences = {
 		}
 		years = 2
 	}

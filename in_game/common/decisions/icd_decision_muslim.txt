@@ -82,7 +82,15 @@ icd_establish_shia_sufi_order = {
 		}
 	}
 	
-
+	allow = {
+		OR = {
+			country_rank = country_rank:rank_empire
+			country_rank = country_rank:rank_kingdom
+		}
+		NOT = {
+			has_cooldown = icd_shia_order_cooldown
+		}
+	}
 	
 	ai_will_do = {
 		value = -100
