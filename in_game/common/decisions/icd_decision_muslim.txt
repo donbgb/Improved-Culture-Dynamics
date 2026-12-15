@@ -135,12 +135,6 @@ icd_establish_shia_sufi_order = {
 	option = { ## externalised ###
 		name = icd_establish_shia_sufi_order.b
 		
-		trigger = {
-			NOT = {
-				has_global_variable = icd_expressive_calling_shia_order
-			}
-		}
-		
 		effect = {
 			if = {
 				limit = { NOT = { has_global_variable = icd_expressive_calling_shia_order } }
@@ -167,12 +161,6 @@ icd_establish_shia_sufi_order = {
 	
 	option = { ## civic ###
 		name = icd_establish_shia_sufi_order.c
-		
-		trigger = {
-			NOT = {
-				has_global_variable = icd_civic_calling_shia_order
-			}
-		}
 		
 		effect = {
 			if = {
@@ -201,11 +189,6 @@ icd_establish_shia_sufi_order = {
 	option = { ## mortifying ###
 		name = icd_establish_shia_sufi_order.d
 		
-		trigger = {
-			NOT = {
-				has_global_variable = icd_mortifying_calling_shia_order
-			}
-		}
 		
 		effect = {
 			if = {

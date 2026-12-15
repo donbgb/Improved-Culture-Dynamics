@@ -26,6 +26,7 @@ icd_culture_on_action = {
 		icd_romani_setup = yes
 		icd_religious_view_setup = yes
 		icd_create_nizari_imamate = yes
+		icd_land_ownership_setup = yes
 	}
 
 }

@@ -36,6 +36,9 @@ icd_politics_setup = {
 							culture = culture:southern_bavarian
 							culture = culture:romansh
 						}
+						capital ?= {
+							location_rank = location_rank:rural_settlement
+						}
 					}
 				}
 			}
@@ -52,10 +55,14 @@ icd_politics_setup = {
 			limit = {
 				OR = {
 					religion.group = religion_group:christian
+					tag = LIT
 					tag = MAL
 					is_subject_of = c:MAL
 					tag = KBO
 					tag = MAK
+					culture = { has_culture_group = culture_group:tibetan_group }
+					culture = culture:uyghur
+					tag = DHF
 				}
 				NOT = {
 					tag = ENG
@@ -89,6 +96,8 @@ icd_politics_setup = {
 					religion.group = religion_group:christian
 					religion.group = religion_group:dharmic
 					has_reform = government_reform:anatolian_beylik
+					tag = DBD
+					tag = DGL
 				}
 				NOT = {
 					has_reform = government_reform:mandala_system
