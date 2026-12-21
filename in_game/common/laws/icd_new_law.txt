@@ -692,8 +692,6 @@
 			global_pop_assimilation_speed = 0.001
 			cultures_capacity = 0.25
 			global_pop_assimilation_speed_modifier = 0.5
-			global_migration_speed_modifier = 0.05
-			court_spending_efficiency = 0.05
 		}
 		potential = {
 			is_colonial_subject = yes

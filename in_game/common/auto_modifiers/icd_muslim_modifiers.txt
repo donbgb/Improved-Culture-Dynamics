@@ -46,5 +46,5 @@ icd_nizari = {
 
 	monthly_political_influence_gain_modifier = 0.02
 	land_morale_modifier = 0.02
-	global_pop_conversion_speed_modifier = 0.025
+	global_pop_conversion_speed_modifier = 0.01
 }
