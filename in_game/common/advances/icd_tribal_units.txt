@@ -1,6 +1,10 @@
-﻿#unlock_tribal_cavalry_renaissance_advance = {
-	#age = age_2_renaissance
-	#unlock_levy = levy_tribal_cavalry_renaissance
+﻿unlock_tribal_cavalry_renaissance_advance = {
+	age = age_2_renaissance
+	unlock_levy = levy_tribal_cavalry_renaissance
 	
-	#requires = unlock_cavalry_advance
-#}
+	potential = {
+		always = no
+	}
+	
+	requires = unlock_cavalry_advance
+}

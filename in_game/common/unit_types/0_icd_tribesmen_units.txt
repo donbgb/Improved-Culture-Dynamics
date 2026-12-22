@@ -1,21 +1,21 @@
-﻿#a_tribal_cavalry_renaissance = {
-	#copy_from = a_age_2_renaissance_light_cavalry
-	#is_special = yes
+﻿a_tribal_cavalry_renaissance = {
+	copy_from = a_age_2_renaissance_light_cavalry
+	is_special = yes
 
-	#movement_speed = 1.0
-	#initiative = 2
-	#buildable = no
-	#levy = yes
+	movement_speed = 1.0
+	initiative = 2
+	buildable = no
+	levy = yes
 	
-	#combat = {
-	#	grasslands = 0.1
-	#	sparse = 0.1
-	#	inland = 0.05
-	#}
+	combat = {
+		grasslands = 0.1
+		sparse = 0.1
+		inland = 0.05
+	}
 	
-	#maintenance_demand =  steppe_horse_archers_maintenance
-	#construction_demand = steppe_horse_archers_construction
+	maintenance_demand =  steppe_horse_archers_maintenance
+	construction_demand = steppe_horse_archers_construction
 	
 
-	#gfx_tags = { spear_tag light_tag }
-#}
+	gfx_tags = { spear_tag light_tag }
+}
