@@ -1211,195 +1211,58 @@ icd_voluntary_conversion_map = {
 	
 }
 
-icd_administrative_law_map = {
+icd_tribesmen_percentage = {
 	map_color = {
 		if = {
-			limit = { 
-				has_owner = yes
-			}
-			if = {
-				limit = {
-					owner = {
-						has_policy = icd_tributary_relations
-					}
-				}
-				value = rgb { 200 86 145 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_autonomous_councils
-					}
-				}
-				value = rgb { 80 180 100 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_communal_assemblies
-					}
-				}
-				value = hsv360 { 78 44 47 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_autonomous_estates
-					}
-				}
-				value = rgb { 152 194 242 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_local_courts
-					}
-				}
-				value = hsv360 { 224 59 80 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_colonial_administration
-					}
-				}
-				value = hsv360 { 230 0 36 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_commissioned_officials
-					}
-				}
-				value = rgb { 52 235 183 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_appointed_domains
-					}
-				}
-				value = hsv360 { 40 87 79 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_service_contracting
-					}
-				}
-				value = rgb { 49 59 86 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_tax_contracting
-					}
-				}
-				value = rgb { 65 25 110 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_rotational_contracting
-					}
-				}
-				value = rgb { 70 200 12 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_military_contracting
-					}
-				}
-				value = rgb { 184 0 0 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_clan_contracting
-					}
-				}
-				value = hsv360 { 20 44 47 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_salaried_appointments
-					}
-				}
-				value = rgb { 90 15 140 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_confederal_municipalities
-					}
-				}
-				value = rgb { 153 122 108 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_federal_states
-					}
-				}
-				value = rgb { 0 153 102 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_kin_domains
-					}
-				}
-				value = rgb { 209 75 8 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_institutional_clergy
-					}
-				}
-				value = hsv360 { 217 13 90 }
-			}
-			else_if = {
-				limit = {
-					owner = {
-						has_policy = icd_commanderies
-					}
-				}
-				value = hsv360 { 247 3 30 }
-			}
-		}
-	}
-
-	tooltip_key = {
-		if = {
 			limit = {
-				has_owner = yes
+				is_ownable = yes
+				population > 0.002
 			}
-			value = ICD_HEATHEN_TOLERANCE_SHOW
+			lerp = {
+				min_color = define:NMapColors|MAP_COLOR_LOW
+				max_color = define:NMapColors|MAP_COLOR_HIGH
+
+				factor = {
+					value = num_pop_type:tribesmen
+					divide = population
+				}
+			}
 		}
-	
+	}
+	tooltip_key = {
+	}
+	legend_key = {
+		desc = "LEGEND_KEY_POPULATION_SHARE_ABOVE_2PERC"
+		color = define:NMapColors|MAP_COLOR_HIGH
+	}
+	legend_key = {
+		desc = "LEGEND_KEY_POPULATION_SHARE_AT_0PERC"
+		color = define:NMapColors|MAP_COLOR_LOW
 	}
 
-	map_markers = {
-		all = no
-	}
+	pop_type = tribesmen
+	small_map_names = location_pop_type_percentage
+	medium_map_names = province_pop_type_percentage
+	large_map_names = country_pop_type_percentage
 
-	small_map_names = location
-	medium_map_names = country
-	large_map_names = country
-
-	small_tooltip_context = country
-	medium_tooltip_context = country
-	large_tooltip_context = country
+	small_tooltip_context = location
+	medium_tooltip_context = location
+	large_tooltip_context = location
 
 	flatmap_behaviour = Always
+	force_brown_in_flatmap = only_in_rg_colorblind_mode
 	use_fow = no
 
-	category = government
-	index = 0
+	category = population
+	index = 1
 
+	map_markers = {
+		market_marker = no
+		fort_marker = no
+		toll_marker = no
+		unit_marker = no
+	}
+	
 	gradient_parameters = {
 		zoom_step = @zoom_step_near
 
@@ -1415,36 +1278,7 @@ icd_administrative_law_map = {
 		after_lighting_blend =		@data_after_lighting_blend
 	}
 	
-	flatmap_gradient_parameters = {
-		zoom_step = @zoom_step_flatmap
-
-		gradient_alpha_inside = 	@flatmap_gradient_alpha_inside
-		gradient_alpha_outside = 	@flatmap_gradient_alpha_outside
-		gradient_width = 			@flatmap_gradient_width
-		gradient_color_mult =		@flatmap_gradient_color_mult
-		edge_width = 				@flatmap_edge_width
-		edge_sharpness = 			@flatmap_edge_sharpness
-		edge_alpha = 				@flatmap_edge_alpha
-		edge_color_mult = 			@flatmap_edge_color_mult
-		before_lighting_blend =		@flatmap_before_lighting_blend
-		after_lighting_blend =		@flatmap_after_lighting_blend
-	}
-	flatmap_gradient_parameters = {
-		zoom_step = @zoom_step_flatmap_far
-
-		gradient_alpha_inside = 	@flatmap_far_gradient_alpha_inside
-		gradient_alpha_outside = 	@flatmap_far_gradient_alpha_outside
-		gradient_width = 			@flatmap_far_gradient_width 
-		gradient_color_mult =		@flatmap_far_gradient_color_mult 
-		edge_width = 				@flatmap_far_edge_width 		
-		edge_sharpness = 			@flatmap_far_edge_sharpness 	
-		edge_alpha = 				@flatmap_far_edge_alpha 	
-		edge_color_mult = 			@flatmap_far_edge_color_mult 
-		before_lighting_blend =		@flatmap_far_before_lighting_blend 
-		after_lighting_blend =		@flatmap_far_after_lighting_blend 
-	}
-	
 	refresh_colors_on_selection_change = yes
 	color_refresh_counters = { Month }
-
+	color_and_names_refresh_counters = { LocationPopulationChanged }
 }
